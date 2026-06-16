@@ -1,0 +1,4 @@
+.env
+antinuke_data.json
+__pycache__/
+*.pyc
